@@ -1,0 +1,203 @@
+html{
+    scroll-behavior: smooth;
+}
+
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: "Arimo", sans-serif !important;
+    font-optical-sizing: auto;
+    user-select: none;
+}
+#logo img{
+    width: 100px;
+    height: auto;
+}
+
+.navbar{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: absolute;
+    width: 100%;
+    transition: all 0.7s ease-in-out;
+    padding-top: 1%;
+    z-index: 9999;
+}
+
+nav{
+    display: flex;
+    flex: 0.9;
+    align-items: center;
+    justify-content: space-around;
+    gap: 3%;
+}
+
+.navItems{
+    display: flex;
+    list-style: none;
+    justify-content: center;
+}
+
+#logo{
+    flex: 2;
+}
+
+#tabLeft{
+    flex: 2;
+    display: flex;
+    justify-content: space-between;
+}
+
+#tabLeft a{
+    text-decoration: none;
+    color: rgb(177, 177, 177);
+    font-weight: 500;
+    font-size: 1.3rem;
+    transition: 0.3s ease color;
+}
+
+#tabLeft a:hover{
+    color: rgb(255, 255, 255);
+}
+
+#tabMiddle{
+    flex: 1;
+}
+
+#tabRight{
+    flex: 3;
+}
+
+#tabMiddle i{
+    text-decoration: none;
+    color: rgb(255, 255, 255);
+    font-size: 1.4rem;
+    transition: 0.3s ease background, 0.3s ease color;
+}
+
+#tabMiddle li{
+    background: rgba(255, 255, 255, 0.3);
+    border-radius: 100%;
+    padding: 6% 7%;
+    border: 1px solid white;
+    transition: 0.3s ease background, 0.3s ease color;
+    cursor: pointer;
+}
+
+#tabMiddle{
+    display: flex;
+    justify-content: space-around;
+}
+
+#tabMiddle li:hover{
+    background: rgb(255, 255, 255);
+    color: rgb(0, 0, 0);
+}
+
+#tabMiddle li:hover > i{
+    color: rgb(0, 0, 0);
+}
+
+#tabRight{
+    display: flex;
+    justify-content: space-between;
+}
+
+#tabRight li{
+    gap: 2%;
+    display: flex;
+}
+
+#tabRight li a{
+    text-decoration: none;
+    font-weight: 800;
+    font-size: 1.1rem;
+    color: white;
+    transition: 0.3s ease color;
+}
+
+#tabRight li a{
+    position: relative;
+    display: inline-block;
+    padding: 15px 30px;
+    color: #ffffff;
+    text-decoration: none;
+    overflow: hidden;
+    transition: color 0.3s ease;
+    border: 2px solid #ffffff;
+    z-index: 1;
+}
+  
+#tabRight li a::before{
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 0%;
+    height: 100%;
+    background: #ffffff;
+    z-index: -1;
+    transition: width 0.5s ease;
+}
+  
+#tabRight li a:hover::before{
+    width: 100%;
+}
+  
+#tabRight li a:hover{
+    color: #000000;
+}
+
+.fixed {
+    position: fixed;
+    padding-top: 0%;
+    background: rgba(0, 0, 0, 0.6); 
+    backdrop-filter: blur(8px);      
+    -webkit-backdrop-filter: blur(8px); 
+    color: white;
+}
+
+@media (max-width: 1100px) {
+    nav{
+        flex: 1;
+    }
+}
+
+@media (max-width: 1306px) {
+    #tabRight li a{
+        padding: 10px 20px;
+    }
+}
+
+@media (max-width: 1178px) {
+    #tabRight li a{
+        padding: 10px 15px;
+    }
+}
+
+@media (max-width: 1114px) {
+    #tabRight li a{
+        padding: 10px 10px;
+    }
+}
+
+.a1 > *{
+    color: white !important;
+}
+
+.copyright{
+    height: 12vh;
+    background-color: black;
+    color: rgb(0, 216, 29);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-weight: 200;
+    font-family: "Press Start 2P", system-ui;
+}

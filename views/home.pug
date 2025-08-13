@@ -1,0 +1,170 @@
+extends base.pug
+
+block style
+   style
+     include ../static/styles/homeStyle.css
+
+block title 
+  title Portfolio
+block icon 
+  link(rel="icon" href="../static/icon/icon.ico" type="x/icon")
+
+block content
+
+  section.hero-section
+    div.block1
+    div.sectionDiv
+      div.leftSide
+        div.intro
+          h1 I'm
+          h1 Kirath Bhat
+        div.typeWrite
+          div.typewriter#typewriter
+            span.text
+        div.aboutMe: p I'm a passionate web developer focused on building responsive, user-friendly, and visually engaging websites. With a strong foundation in both front-end and back-end technologies, I enjoy crafting digital experiences that not only look great but also perform seamlessly across devices.
+        a(href="#contactme")
+            div.cnct#cnct 
+              p Let's connect
+              div#cnctArrow.bi.bi-arrow-right-circle
+        
+      div.rightSide 
+        div#model-container
+
+  section.skillSheet#skillsheet
+    div.skillCont
+      h1 Skills
+      div(class="skills-section")
+        div(class="category")
+          button(class="dropdown-btn" aria-expanded="false") Languages
+          div(class="dropdown-content" role="region" aria-hidden="true")
+            div(class="grid-container")
+              div(class="skill")
+                img(src="/static/icons/html.webp" alt="") 
+                | HTML
+              div(class="skill")
+                img(src="/static/icons/css.webp" alt="") 
+                | CSS
+              div(class="skill")
+                img(src="/static/icons/js.png" alt="") 
+                | JavaScript
+              div(class="skill")
+                img(src="/static/icons/lua.png" alt="") 
+                | Lua
+
+        div(class="category")
+          button(class="dropdown-btn" aria-expanded="false") Frameworks
+          div(class="dropdown-content" role="region" aria-hidden="true")
+            div(class="grid-container")
+              div(class="skill")
+                img(src="/static/icons/nodejs.png" alt="") 
+                | Node.js
+              div(class="skill")
+                img(src="/static/icons/express.png" alt="") 
+                | Express
+              div(class="skill")
+                img(src="/static/icons/pug.png" alt="") 
+                | Pug
+
+        div(class="category")
+          button(class="dropdown-btn" aria-expanded="false") Libraries
+          div(class="dropdown-content" role="region" aria-hidden="true")
+            div(class="grid-container")
+              div(class="skill")
+                img(src="/static/icons/mongoose.webp" alt="") 
+                | Mongoose
+              div(class="skill")
+                img(src="/static/icons/socketio.png" alt="").socketio 
+                | Socket.IO
+              div(class="skill")
+                img(src="/static/icons/threejs.webp" alt="").threejs 
+                | Three.js
+
+        div(class="category")
+          button(class="dropdown-btn" aria-expanded="false") Databases
+          div(class="dropdown-content" role="region" aria-hidden="true")
+            div(class="grid-container")
+              div(class="skill")
+                img(src="/static/icons/mongodb.png" alt="") 
+                | MongoDB
+
+        div(class="category")
+          button(class="dropdown-btn" aria-expanded="false") Tools
+          div(class="dropdown-content" role="region" aria-hidden="true")
+            div(class="grid-container")
+              div(class="skill")
+                img(src="/static/icons/git.png" alt="") 
+                | Git
+              div(class="skill")
+                img(src="/static/icons/github.png" alt="").github 
+                | GitHub
+        
+        div(class="category")
+          button(class="dropdown-btn" aria-expanded="false") Game Engines
+          div(class="dropdown-content" role="region" aria-hidden="true")
+            div(class="grid-container")
+              div(class="skill")
+                img(src="/static/icons/rblx.png" alt="") 
+                | Roblox Studio
+
+  section.card-container#projects
+    .headPro
+      h1#headProHead Projects
+    .projects
+      .card
+        .card-top
+          img(src="/static/assets/win10.png", alt="Project Image")
+          a(href="https://kirath-windowsreplica.netlify.app/" target="_blank"): .icon-btn.icon-left 🚀
+        .card-content
+          h2 Windows 10 Replica
+          p Windows 10 GUI replica built with HTML, CSS, and JavaScript, featuring a taskbar, start menu, and interactive desktop icons. It has functioning applications and some easter eggs!
+          .tags
+            span.tag-ts #html
+            span.tag-react #css
+            span.tag-node #js
+
+      .card
+        .card-top
+          img(src="/static/assets/chat.png", alt="Project Image")
+          a(href="https://github.com/KirathBhat/realtime-chatapp" target="_blank"): .icon-btn.icon-left 🚀
+        .card-content
+          h2 Realtime ChatApp
+          p A realtime chatapp made using Node, Express, Pug and SocketIO that allows users on the same IP to chat with each other in a simple room interface in real time.
+          .tags
+            span.tag-ts #nodejs
+            span.tag-react #express
+            span.tag-tw #pug
+            span.tag-node #socketio
+
+      .card
+        .card-top
+          img(src="/static/assets/covid.png", alt="Project Image")
+          a(href="https://kirath-coronaupdatemap.netlify.app/" target="_blank"): .icon-btn.icon-left 🚀
+        .card-content
+          h2 COVID-19 Pin Map
+          p This webpage shows color-coded corona infection severity cases of over 400 cities around the world using actual 2022 data. It shows where the virus was most active.
+          .tags
+            span.tag-ts #nodejs
+            span.tag-tw #openstreetmap
+            span.tag-node #express
+          
+  section.containerform#contactme
+    video(autoplay muted loop playsinline)
+      source(src="/static/assets/bg.mp4" type="video/mp4")
+    .contact-form
+      h2 Contact.
+      form
+        label(for='name') //Your Name
+        input#name(type='text', placeholder='What is your good name?')
+        label(for='email') //Your Email
+        input#email(type='email', placeholder='What is your email address?')
+        label(for='message') //Your Message
+        textarea#message(rows='6', placeholder='What do you want to say?')
+        button(type='submit') Send Message
+
+block script 
+  script(src="../static/scripts/homeScript.js")
+  script(type="module", src="../static/main.js")
+  <script>
+  
+  
+  
