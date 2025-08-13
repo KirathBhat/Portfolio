@@ -1,0 +1,16 @@
+{
+  "name": "portfolio-packages",
+  "version": "2.0.0",
+  "description": "Package NPM files for portfolio page",
+  "main": "app.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "Kirath Bhat",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^5.1.0",
+    "pug": "^3.0.3",
+    "three": "^0.179.1"
+  }
+}
